@@ -1,6 +1,6 @@
 {
   "name": "my-app",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "scripts": {
     "ng": "ng",
     "dev": "ng serve",
@@ -8,7 +8,8 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:my-app": "node dist/my-app/server/server.mjs",
-    "prepare": "husky"
+    "prepare": "husky",
+    "release": "standard-version"
   },
   "prettier": {
     "printWidth": 100,
@@ -48,6 +49,7 @@
     "husky": "^9.1.7",
     "jsdom": "^27.1.0",
     "postcss": "^8.5.3",
+    "standard-version": "^9.5.0",
     "tailwindcss": "^4.1.12",
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
